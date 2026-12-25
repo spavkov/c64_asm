@@ -1,0 +1,43 @@
+; Hardware names shared by every part
+VIC_SPR   = $d000      ; x0,y0,x1,y1...
+VIC_XMSB  = $d010
+VIC_CR1   = $d011
+VIC_RASTER = $d012
+VIC_SPREN = $d015
+VIC_CR2   = $d016
+VIC_SPRYE = $d017
+VIC_MEM   = $d018
+VIC_IRQ   = $d019
+VIC_IRQEN = $d01a
+VIC_SPRPR = $d01b
+VIC_SPRMC = $d01c
+VIC_SPRXE = $d01d
+VIC_BORDER = $d020
+VIC_BG0   = $d021
+VIC_BG1   = $d022
+VIC_BG2   = $d023
+VIC_BG3   = $d024
+VIC_SMC1  = $d025
+VIC_SMC2  = $d026
+VIC_SCOL  = $d027
+COLRAM    = $d800
+CIA1_ICR  = $dc0d
+CIA2_PRA  = $dd00      ; VIC bank: 3=$0000 2=$4000 1=$8000 0=$c000
+CIA2_ICR  = $dd0d
+
+BLACK = 0
+WHITE = 1
+RED = 2
+CYAN = 3
+PURPLE = 4
+GREEN = 5
+BLUE = 6
+YELLOW = 7
+ORANGE = 8
+BROWN = 9
+PINK = 10
+DGREY = 11
+GREY = 12
+LGREEN = 13
+LBLUE = 14
+LGREY = 15
